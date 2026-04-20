@@ -2,10 +2,10 @@ import { CommonModule } from '@angular/common';
 import { ChangeDetectionStrategy, Component, Input, OnChanges } from '@angular/core';
 import { MatButtonModule } from '@angular/material/button';
 import { RouterLink } from '@angular/router';
-import { NgChartsModule } from 'ng2-charts';
+import { BaseChartDirective } from 'ng2-charts';
 import { Chart, ChartConfiguration, registerables } from 'chart.js';
 import annotationPlugin from 'chartjs-plugin-annotation';
-import { Observable, map, shareReplay, switchMap, of } from 'rxjs';
+import { Observable, map, of, shareReplay } from 'rxjs';
 import { ReadingService } from '../../services/reading.service';
 import { HistoricalDay } from '../../models/reading.model';
 
@@ -14,7 +14,7 @@ Chart.register(...registerables, annotationPlugin);
 @Component({
   selector: 'app-historical-trend',
   standalone: true,
-  imports: [CommonModule, RouterLink, MatButtonModule, NgChartsModule],
+  imports: [CommonModule, RouterLink, MatButtonModule, BaseChartDirective],
   templateUrl: './historical-trend.component.html',
   styleUrl: './historical-trend.component.scss',
   changeDetection: ChangeDetectionStrategy.OnPush

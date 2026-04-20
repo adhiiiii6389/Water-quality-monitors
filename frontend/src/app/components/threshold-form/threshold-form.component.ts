@@ -20,7 +20,7 @@ import { Line } from '../../models/line.model';
 export class ThresholdFormComponent implements OnChanges {
   @Input({ required: true }) line!: Line;
 
-  readonly form = this.fb.group({
+  readonly form = this.fb.nonNullable.group({
     phMin: [6.5, [Validators.required, Validators.min(0)]],
     phMax: [8.5, [Validators.required, Validators.min(0)]],
     turbidityMax: [50, [Validators.required, Validators.min(0)]],

@@ -1,0 +1,11 @@
+<div class="threshold-form" *ngIf="line">
+  <h2>{{ line.name }} Thresholds</h2>
+  <form [formGroup]="form" class="grid">
+    <mat-form-field appearance="outline"><mat-label>pH Min</mat-label><input matInput type="number" step="0.01" formControlName="phMin"></mat-form-field>
+    <mat-form-field appearance="outline"><mat-label>pH Max</mat-label><input matInput type="number" step="0.01" formControlName="phMax"></mat-form-field>
+    <mat-form-field appearance="outline"><mat-label>Turbidity Max</mat-label><input matInput type="number" step="0.01" formControlName="turbidityMax"></mat-form-field>
+    <mat-form-field appearance="outline"><mat-label>Conductivity Min</mat-label><input matInput type="number" step="0.01" formControlName="conductivityMin"></mat-form-field>
+    <mat-form-field appearance="outline"><mat-label>Conductivity Max</mat-label><input matInput type="number" step="0.01" formControlName="conductivityMax"></mat-form-field>
+  </form>
+  <button mat-raised-button color="primary" type="button" (click)="save()">Update Thresholds</button>
+</div>

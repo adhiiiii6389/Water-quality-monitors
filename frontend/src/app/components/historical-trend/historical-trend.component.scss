@@ -1,0 +1,38 @@
+.chart-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: var(--shadow);
+}
+
+.chart-header,
+.chart-legend {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.chart-header {
+  margin-bottom: 8px;
+}
+
+.chart-title {
+  font-weight: 700;
+}
+
+.chart-legend {
+  justify-content: flex-start;
+  gap: 18px;
+  margin-bottom: 10px;
+  color: var(--text-secondary);
+  font-size: 0.92rem;
+}
+
+.legend-item.ph { color: #3E7D5B; }
+.legend-item.conductivity { color: #1B3A2D; }
+.legend-item.turbidity { color: #8B6340; }
+
+.chart-container {
+  height: 220px;
+}

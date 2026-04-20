@@ -1,0 +1,32 @@
+.header {
+  height: 60px;
+  background: var(--dark-green);
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 0 24px;
+}
+
+.title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.range-select,
+.search-field {
+  margin-bottom: -1.25em;
+}
+
+.range-select {
+  width: 180px;
+}
+
+.search-field {
+  flex: 1;
+}
+
+:host ::ng-deep .mat-mdc-text-field-wrapper {
+  background: rgba(255, 255, 255, 0.08);
+}

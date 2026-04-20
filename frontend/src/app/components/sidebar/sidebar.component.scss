@@ -1,0 +1,44 @@
+.sidebar {
+  width: 240px;
+  background: var(--dark-green);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  padding: 20px 0;
+  flex-shrink: 0;
+}
+
+.brand {
+  color: var(--gold);
+  font-size: 2rem;
+  font-weight: 700;
+  padding: 0 24px 24px;
+  letter-spacing: 0.06em;
+}
+
+nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 24px;
+  color: #fff;
+  transition: background 0.2s ease, transform 0.2s ease;
+  border-left: 3px solid transparent;
+}
+
+.nav-item:hover,
+.nav-item.active {
+  background: var(--medium-green);
+  border-left-color: var(--gold);
+}
+
+.nav-item mat-icon {
+  width: 20px;
+  height: 20px;
+}

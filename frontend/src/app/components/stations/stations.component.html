@@ -1,0 +1,12 @@
+<div class="stations-grid">
+  <mat-card class="stations-list-card">
+    <h1>Stations</h1>
+    <mat-nav-list>
+      <a mat-list-item *ngFor="let line of lines$ | async" (click)="selectLine(line)">{{ line.name }}</a>
+    </mat-nav-list>
+  </mat-card>
+
+  <mat-card class="threshold-card" *ngIf="selectedLine">
+    <app-threshold-form [line]="selectedLine"></app-threshold-form>
+  </mat-card>
+</div>

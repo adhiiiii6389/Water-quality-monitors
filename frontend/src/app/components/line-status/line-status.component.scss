@@ -1,0 +1,79 @@
+.station-card {
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+  background: var(--card-bg);
+  padding: 20px;
+  margin-bottom: 24px;
+}
+
+.card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.station-name {
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.location {
+  color: var(--text-secondary);
+  font-size: 0.92rem;
+}
+
+.metrics-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.metric-tile {
+  position: relative;
+  min-height: 130px;
+  border-radius: 16px;
+  background: linear-gradient(180deg, rgba(245, 240, 232, 0.85), rgba(255, 255, 255, 1));
+  border: 1px solid rgba(27, 58, 45, 0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  color: var(--dark-green);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.metric-tile:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(27, 58, 45, 0.08);
+}
+
+.metric-tile.alert {
+  border-color: rgba(224, 92, 58, 0.35);
+}
+
+.metric-value {
+  font-size: 1.9rem;
+  font-weight: 700;
+}
+
+.metric-label {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+}
+
+.warn-icon {
+  color: var(--alert);
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+
+@media (max-width: 900px) {
+  .metrics-row {
+    grid-template-columns: 1fr;
+  }
+}

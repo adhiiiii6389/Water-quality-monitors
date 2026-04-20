@@ -1,0 +1,34 @@
+<mat-card class="station-card">
+  <div class="card-header">
+    <div>
+      <div class="station-name">{{ lineMetric.lineName }}</div>
+      <div class="location">{{ lineMetric.location }}</div>
+    </div>
+    <mat-slide-toggle [checked]="lineMetric.healthOk" color="primary">
+      {{ lineMetric.healthOk ? 'Online' : 'Alert' }}
+    </mat-slide-toggle>
+  </div>
+
+  <div class="metrics-row">
+    <div class="metric-tile" [class.alert]="lineMetric.phAlert">
+      <mat-icon>thermostat</mat-icon>
+      <div class="metric-value">{{ lineMetric.latestPh | number:'1.1-2' }}</div>
+      <div class="metric-label">pH</div>
+      <mat-icon *ngIf="lineMetric.phAlert" class="warn-icon">warning</mat-icon>
+    </div>
+    <div class="metric-tile" [class.alert]="lineMetric.turbidityAlert">
+      <mat-icon>cloud</mat-icon>
+      <div class="metric-value">{{ lineMetric.latestTurbidity | number:'1.1-2' }}</div>
+      <div class="metric-label">Turbidity (NTU)</div>
+      <mat-icon *ngIf="lineMetric.turbidityAlert" class="warn-icon">warning</mat-icon>
+    </div>
+    <div class="metric-tile" [class.alert]="lineMetric.conductivityAlert">
+      <mat-icon>bolt</mat-icon>
+      <div class="metric-value">{{ lineMetric.latestConductivity | number:'1.1-2' }}</div>
+      <div class="metric-label">Conductivity (µS/cm)</div>
+      <mat-icon *ngIf="lineMetric.conductivityAlert" class="warn-icon">warning</mat-icon>
+    </div>
+  </div>
+
+  <app-historical-trend [lineId]="lineMetric.lineId" [days]="7"></app-historical-trend>
+</mat-card>

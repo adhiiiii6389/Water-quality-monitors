@@ -1,0 +1,20 @@
+.status-bar {
+  height: 42px;
+  background: #fff;
+  border-top: 1px solid rgba(27, 58, 45, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 0 24px;
+  font-size: 0.92rem;
+}
+
+.alerts {
+  color: var(--medium-green);
+  font-weight: 600;
+}
+
+.alerts.has-alerts {
+  color: var(--alert);
+}

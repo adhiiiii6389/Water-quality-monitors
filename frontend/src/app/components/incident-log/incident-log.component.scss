@@ -1,0 +1,53 @@
+.incident-card {
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+  padding: 20px;
+  background: #fff;
+}
+
+.card-header,
+.card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.card-header {
+  margin-bottom: 14px;
+}
+
+.card-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.new-incident-btn {
+  background: var(--dark-green);
+  color: #fff;
+}
+
+.incident-table {
+  width: 100%;
+}
+
+.incident-row {
+  transition: background 0.2s ease;
+}
+
+.incident-row:hover {
+  background: rgba(245, 240, 232, 0.8);
+}
+
+.status-active {
+  color: var(--alert);
+  font-weight: 700;
+}
+
+.status-resolved {
+  color: #6a6a6a;
+}
+
+.card-footer {
+  margin-top: 12px;
+}

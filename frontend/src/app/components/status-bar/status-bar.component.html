@@ -1,0 +1,7 @@
+<div class="status-bar">
+  <span>System Time: {{ systemTime$ | async | date:'medium' }}</span>
+  <span>Data Source: Primary DB</span>
+  <ng-container *ngIf="activeCount$ | async as activeCount">
+    <span class="alerts" [class.has-alerts]="activeCount.count > 0">⚠ Active Alerts: {{ activeCount.count }}</span>
+  </ng-container>
+</div>

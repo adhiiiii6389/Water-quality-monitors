@@ -1,0 +1,14 @@
+<div class="chart-card" *ngIf="chartData$ | async as chartData">
+  <div class="chart-header">
+    <span class="chart-title">Historical Trend</span>
+    <button mat-stroked-button routerLink="/reports">View Full Report</button>
+  </div>
+  <div class="chart-legend">
+    <span class="legend-item ph">● pH</span>
+    <span class="legend-item conductivity">● Conductivity</span>
+    <span class="legend-item turbidity">● Turbidity</span>
+  </div>
+  <div class="chart-container">
+    <canvas baseChart [data]="chartData" [options]="chartOptions" type="line"></canvas>
+  </div>
+</div>

@@ -1,0 +1,19 @@
+.stations-grid {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 24px;
+}
+
+.stations-list-card,
+.threshold-card {
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+  background: #fff;
+  padding: 20px;
+}
+
+@media (max-width: 900px) {
+  .stations-grid {
+    grid-template-columns: 1fr;
+  }
+}

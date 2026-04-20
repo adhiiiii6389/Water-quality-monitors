@@ -1,0 +1,8 @@
+<div class="dashboard-grid" *ngIf="dashboardData$ | async as data">
+  <div class="left-panel">
+    <app-line-status *ngFor="let line of data.lines" [lineMetric]="line"></app-line-status>
+  </div>
+  <div class="right-panel">
+    <app-incident-log></app-incident-log>
+  </div>
+</div>
